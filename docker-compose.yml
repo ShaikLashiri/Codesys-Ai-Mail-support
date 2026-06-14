@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  ai-support-agent:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: codesys-ai-support-agent
+    restart: unless-stopped
+    
+    # Securely inject email credentials
+    env_file:
+      - config/.env
+    
+    environment:
+      # Bridge connection to the Windows Host's GPU-accelerated Ollama engine
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+      # Ensure Python prints directly to the console without buffering
+      - PYTHONUNBUFFERED=1
+    
+    volumes:
+      # Persist the SQLite Database, Excel Tracking Sheet, and Chroma Vector DB
+      - ./data:/app/data
+      # Allow live-editing of response templates and config without rebuilding Docker
+      - ./config:/app/config
+      # Map logs
+      - ./logs:/app/logs
+    
+    # Required for host.docker.internal to work on some Linux/Docker versions
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
