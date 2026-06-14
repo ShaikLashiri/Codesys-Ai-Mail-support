@@ -1,0 +1,57 @@
+# ==============================================================================
+# AI Support Email Analysis System - Configuration (MVP)
+# ==============================================================================
+
+app:
+  name: "AI Support Email Analysis System"
+  version: "1.0.0"
+
+# ------------------------------------------------------------------------------
+# Email Source Settings
+# ------------------------------------------------------------------------------
+email:
+  source: "imap"
+  imap_server: "imap.gmail.com"
+  imap_port: 993
+  smtp_server: "smtp.gmail.com"
+  smtp_port: 587
+  username: ""
+  password: ""
+
+# ------------------------------------------------------------------------------
+# Ollama LLM Settings
+# ------------------------------------------------------------------------------
+ollama:
+  base_url: "http://localhost:11434"
+  model: "llama3.2:1b"
+  temperature: 0.3
+  max_tokens: 2048
+  timeout: 600
+  retry_attempts: 3
+  retry_delay: 2
+
+# ------------------------------------------------------------------------------
+# ChromaDB / RAG Settings
+# ------------------------------------------------------------------------------
+chroma:
+  persist_directory: "data/chroma_db"
+  collection_name: "support_docs"
+  embedding_model: "all-MiniLM-L6-v2"
+  docs_directory: "knowledge_base/docs"
+  max_results: 5
+
+# ------------------------------------------------------------------------------
+# Output Settings
+# ------------------------------------------------------------------------------
+output:
+  excel_path: "data/tracking.xlsx"
+  state_file: "data/processing_state.json"
+  database_path: "data/emails.db"
+
+# ------------------------------------------------------------------------------
+# Logging Settings
+# ------------------------------------------------------------------------------
+logging:
+  level: "INFO"
+  file: "logs/app.log"
+  console_output: true

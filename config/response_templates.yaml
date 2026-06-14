@@ -1,0 +1,55 @@
+templates:
+  technical_support:
+    subject_prefix: "Re: "
+    greeting: "Dear {sender_name},"
+    opening: "Thank you for reaching out to our technical support team. We've reviewed your inquiry regarding {subject}."
+    body: "Based on our analysis, here are the recommended steps to resolve your issue:\n\n{recommendations}\n\nAdditional context from our knowledge base:\n{context}"
+    closing: "If you continue to experience issues, please don't hesitate to reach out. We're here to help."
+    signature: "Best regards,\nTechnical Support Team\nAI Support System"
+
+  product_inquiry:
+    subject_prefix: "Re: "
+    greeting: "Dear {sender_name},"
+    opening: "Thank you for your interest in our products. We're happy to provide you with the information you need."
+    body: "Here's what we found regarding your inquiry:\n\n{recommendations}\n\n{context}"
+    closing: "Please let us know if you have any additional questions. We'd be glad to assist further."
+    signature: "Best regards,\nProduct Team\nAI Support System"
+
+  complaint:
+    subject_prefix: "Re: "
+    greeting: "Dear {sender_name},"
+    opening: "We sincerely apologize for the inconvenience you've experienced. Your feedback is very important to us, and we take your concerns seriously."
+    body: "We've reviewed your complaint and here are the steps we're taking to address it:\n\n{recommendations}\n\n{context}"
+    closing: "We value your business and are committed to resolving this matter to your satisfaction. A member of our team will follow up with you shortly."
+    signature: "Sincerely,\nCustomer Relations Team\nAI Support System"
+
+  billing:
+    subject_prefix: "Re: "
+    greeting: "Dear {sender_name},"
+    opening: "Thank you for contacting us regarding your billing concern. We understand the importance of accurate billing."
+    body: "Here's what we found regarding your billing inquiry:\n\n{recommendations}\n\n{context}"
+    closing: "If you need further clarification on your billing, please don't hesitate to contact us."
+    signature: "Best regards,\nBilling Department\nAI Support System"
+
+  feature_request:
+    subject_prefix: "Re: "
+    greeting: "Dear {sender_name},"
+    opening: "Thank you for your feature suggestion! We truly appreciate customers who help us improve our products."
+    body: "We've noted your request:\n\n{recommendations}\n\nHere's some relevant information:\n{context}"
+    closing: "Your suggestion has been logged and will be reviewed by our product team. We'll keep you updated on any developments."
+    signature: "Best regards,\nProduct Development Team\nAI Support System"
+
+  general:
+    subject_prefix: "Re: "
+    greeting: "Dear {sender_name},"
+    opening: "Thank you for contacting us. We're happy to assist you."
+    body: "Here's the information we have regarding your inquiry:\n\n{recommendations}\n\n{context}"
+    closing: "Please feel free to reach out if you have any other questions."
+    signature: "Best regards,\nSupport Team\nAI Support System"
+
+default_template: general
+
+company:
+  name: "AI Support System"
+  support_email: "support@company.com"
+  website: "https://www.company.com"

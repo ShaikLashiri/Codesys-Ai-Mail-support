@@ -1,0 +1,115 @@
+{
+  "processed": {
+    "email-001": {
+      "timestamp": "2026-06-14T16:17:44.688583"
+    },
+    "email-002": {
+      "timestamp": "2026-06-14T16:17:56.081208"
+    },
+    "email-003": {
+      "timestamp": "2026-06-14T16:18:05.693508"
+    },
+    "imap-6201": {
+      "timestamp": "2026-06-14T18:13:39.942124"
+    },
+    "imap-6202": {
+      "timestamp": "2026-06-14T18:15:43.099171"
+    },
+    "imap-6190": {
+      "timestamp": "2026-06-14T18:37:57.869676"
+    },
+    "imap-6191": {
+      "timestamp": "2026-06-14T18:40:04.617252"
+    },
+    "imap-6194": {
+      "timestamp": "2026-06-14T18:41:16.649738"
+    },
+    "imap-6197": {
+      "timestamp": "2026-06-14T18:42:11.890888"
+    },
+    "imap-6219": {
+      "timestamp": "2026-06-14T18:44:14.428097"
+    },
+    "imap-5855": {
+      "timestamp": "2026-06-14T20:24:26.787073"
+    },
+    "imap-5856": {
+      "timestamp": "2026-06-14T20:24:26.886892"
+    },
+    "imap-5857": {
+      "timestamp": "2026-06-14T20:24:26.981922"
+    },
+    "imap-5858": {
+      "timestamp": "2026-06-14T20:26:13.734847"
+    },
+    "imap-5859": {
+      "timestamp": "2026-06-14T20:26:50.406590"
+    },
+    "imap-5860": {
+      "timestamp": "2026-06-14T20:26:50.534003"
+    },
+    "imap-5861": {
+      "timestamp": "2026-06-14T20:26:50.659365"
+    },
+    "imap-5863": {
+      "timestamp": "2026-06-14T20:26:50.804190"
+    },
+    "imap-6221": {
+      "timestamp": "2026-06-14T20:26:50.927104"
+    }
+  },
+  "failed": {
+    "imap-6211": {
+      "timestamp": "2026-06-14T18:02:08.729367",
+      "reason": "Ollama returned HTTP 404: {\"error\":\"model 'phi3' not found\"}"
+    },
+    "imap-6212": {
+      "timestamp": "2026-06-14T18:02:08.745893",
+      "reason": "Ollama returned HTTP 404: {\"error\":\"model 'phi3' not found\"}"
+    },
+    "imap-6213": {
+      "timestamp": "2026-06-14T18:02:08.768305",
+      "reason": "Ollama returned HTTP 404: {\"error\":\"model 'phi3' not found\"}"
+    },
+    "imap-6214": {
+      "timestamp": "2026-06-14T18:02:08.786105",
+      "reason": "Ollama returned HTTP 404: {\"error\":\"model 'phi3' not found\"}"
+    },
+    "imap-6215": {
+      "timestamp": "2026-06-14T18:02:08.800996",
+      "reason": "Ollama returned HTTP 404: {\"error\":\"model 'phi3' not found\"}"
+    },
+    "imap-6217": {
+      "timestamp": "2026-06-14T18:02:08.817401",
+      "reason": "Ollama returned HTTP 404: {\"error\":\"model 'phi3' not found\"}"
+    },
+    "imap-6199": {
+      "timestamp": "2026-06-14T18:11:30.807051",
+      "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
+    },
+    "imap-6200": {
+      "timestamp": "2026-06-14T18:12:28.423582",
+      "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
+    },
+    "imap-6203": {
+      "timestamp": "2026-06-14T18:17:19.712415",
+      "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
+    },
+    "imap-6204": {
+      "timestamp": "2026-06-14T18:18:32.891266",
+      "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
+    },
+    "imap-6205": {
+      "timestamp": "2026-06-14T18:20:11.560953",
+      "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
+    },
+    "imap-6206": {
+      "timestamp": "2026-06-14T18:22:08.962233",
+      "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
+    },
+    "imap-6208": {
+      "timestamp": "2026-06-14T18:23:49.765234",
+      "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
+    }
+  }
+}
