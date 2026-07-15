@@ -25,7 +25,7 @@ logger = get_logger(__name__)
 # Extraction prompt
 # ---------------------------------------------------------------------------
 EXTRACTION_PROMPT = """\
-You are an expert support analyst. Analyse the following customer support email \
+You are an expert sales and support analyst. Analyse the following customer email \
 and extract the key information.
 
 Subject: {subject}
@@ -37,10 +37,10 @@ Extract and return a JSON object with EXACTLY these fields:
 {{
   "company_name": "name of the customer's company (or empty string if not mentioned)",
   "contact": "name of the person who sent the email (or empty string)",
-  "requirement": "a clear, concise description of what the customer needs",
-  "product": "the CODESYS product or technology mentioned (e.g. CODESYS Automation Server, CODESYS HMI, CODESYS Runtime, or empty string)",
+  "requirement": "a clear, concise description of what the customer needs (e.g. number of axes, basic vs standard control needs, features required)",
+  "product": "any specific CODESYS product mentioned (or empty string)",
   "priority": "one of: low | medium | high | critical",
-  "email_type": "classify the email as ONE of: Technical Issue | Product Inquiry | Junk / Spam | Other"
+  "email_type": "classify the email as ONE of: Sales Inquiry | Technical Issue | Product Inquiry | Junk / Spam | Other"
 }}
 
 Return ONLY valid JSON. No explanation, no markdown, no code fences.
@@ -50,23 +50,23 @@ Return ONLY valid JSON. No explanation, no markdown, no code fences.
 # Solution generation prompt
 # ---------------------------------------------------------------------------
 SOLUTION_PROMPT = """\
-You are a CODESYS technical support expert. Based on the customer requirement \
-and the retrieved product documentation below, provide a concise solution recommendation.
+You are a CODESYS Technical Sales Engineer. Based on the customer requirement \
+and the provided product catalog, recommend the perfect CODESYS license for them.
 
 Customer Requirement:
 {requirement}
 
-Product: {product}
 Company: {company_name}
 
-Retrieved Documentation:
+Product Catalog Context:
 {context}
 
 Instructions:
-- Provide a clear, actionable solution recommendation (3-6 sentences).
-- Reference specific CODESYS features or documentation sections if available.
-- If the documentation does not directly answer the requirement, say so and \
-  suggest next steps.
+- Provide a clear, persuasive sales recommendation (3-6 sentences).
+- Explicitly suggest ONE specific product from the catalog that best fits their needs.
+- You MUST include the exact Price and the direct Store Link from the catalog.
+- Clearly state whether the suggested product is a "Basic/Starter" license or an advanced/standard license based on the catalog info.
+- If their requirement is purely technical and not a sales inquiry, provide a polite technical response instead.
 
 Your recommendation:
 """
@@ -87,6 +87,7 @@ class OllamaClient:
         self._max_tokens = int(config.get("max_tokens", 2048))
         self._timeout = int(config.get("timeout", 120))
         self._retry_attempts = int(config.get("retry_attempts", 3))
+        self._api_key = config.get("api_key", "")
 
         self._session = requests.Session()
 
@@ -157,7 +158,7 @@ class OllamaClient:
             requirement=extracted.get("requirement", ""),
             product=extracted.get("product", ""),
             company_name=extracted.get("company_name", ""),
-            context=self._truncate(context, 3000) if context else "No documentation available.",
+            context=self._truncate(context, 15000) if context else "No documentation available.",
         )
 
         solution = self._generate(prompt).strip()
@@ -197,6 +198,10 @@ class OllamaClient:
             },
         }
 
+        headers = {}
+        if self._api_key:
+            headers["Authorization"] = f"Bearer {self._api_key}"
+
         last_exc: Optional[Exception] = None
 
         for attempt in range(1, self._retry_attempts + 1):
@@ -208,6 +213,7 @@ class OllamaClient:
                 response = self._session.post(
                     f"{self._base_url}/api/generate",
                     json=payload,
+                    headers=headers,
                     timeout=self._timeout,
                 )
 

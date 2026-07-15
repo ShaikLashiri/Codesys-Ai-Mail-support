@@ -52,6 +52,7 @@ class ConfigLoader:
             "CHROMA_PERSIST_DIR": ("chroma", "persist_directory"),
             "EMAIL_ACCOUNT": ("email", "username"),
             "EMAIL_PASSWORD": ("email", "password"),
+            "OLLAMA_API_KEY": ("ollama", "api_key"),
         }
         for env_key, config_path in env_map.items():
             value = os.environ.get(env_key)

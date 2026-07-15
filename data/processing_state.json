@@ -56,6 +56,138 @@
     },
     "imap-6221": {
       "timestamp": "2026-06-14T20:26:50.927104"
+    },
+    "imap-5850": {
+      "timestamp": "2026-06-15T21:50:32.806409"
+    },
+    "imap-5851": {
+      "timestamp": "2026-06-15T21:50:33.026903"
+    },
+    "imap-5853": {
+      "timestamp": "2026-06-15T21:50:33.277017"
+    },
+    "imap-5854": {
+      "timestamp": "2026-06-15T21:50:33.492644"
+    },
+    "imap-6222": {
+      "timestamp": "2026-06-15T21:55:20.563812"
+    },
+    "imap-6225": {
+      "timestamp": "2026-06-15T21:55:21.546190"
+    },
+    "imap-6226": {
+      "timestamp": "2026-06-15T21:55:22.291381"
+    },
+    "imap-6228": {
+      "timestamp": "2026-06-15T21:55:23.890188"
+    },
+    "imap-6229": {
+      "timestamp": "2026-06-15T21:55:25.642628"
+    },
+    "imap-278": {
+      "timestamp": "2026-06-16T19:31:12.066496"
+    },
+    "imap-279": {
+      "timestamp": "2026-06-16T19:31:12.223583"
+    },
+    "imap-280": {
+      "timestamp": "2026-06-16T19:31:12.397102"
+    },
+    "imap-281": {
+      "timestamp": "2026-06-16T19:31:12.572071"
+    },
+    "imap-282": {
+      "timestamp": "2026-06-16T19:31:12.756222"
+    },
+    "imap-283": {
+      "timestamp": "2026-06-16T19:31:12.935351"
+    },
+    "imap-284": {
+      "timestamp": "2026-06-16T19:31:13.111767"
+    },
+    "imap-285": {
+      "timestamp": "2026-06-16T19:32:17.740516"
+    },
+    "imap-286": {
+      "timestamp": "2026-06-16T19:32:17.960131"
+    },
+    "imap-287": {
+      "timestamp": "2026-06-16T19:32:18.127116"
+    },
+    "imap-269": {
+      "timestamp": "2026-06-16T19:50:43.763871"
+    },
+    "imap-270": {
+      "timestamp": "2026-06-16T19:50:43.996867"
+    },
+    "imap-271": {
+      "timestamp": "2026-06-16T19:50:44.361314"
+    },
+    "imap-272": {
+      "timestamp": "2026-06-16T19:50:44.559082"
+    },
+    "imap-273": {
+      "timestamp": "2026-06-16T19:50:44.753798"
+    },
+    "imap-274": {
+      "timestamp": "2026-06-16T19:50:44.986951"
+    },
+    "imap-275": {
+      "timestamp": "2026-06-16T19:50:45.165588"
+    },
+    "imap-276": {
+      "timestamp": "2026-06-16T19:50:45.343414"
+    },
+    "imap-277": {
+      "timestamp": "2026-06-16T19:50:45.531350"
+    },
+    "imap-289": {
+      "timestamp": "2026-06-16T19:51:06.869825"
+    },
+    "imap-252": {
+      "timestamp": "2026-06-16T20:02:51.995707"
+    },
+    "imap-254": {
+      "timestamp": "2026-06-16T20:02:52.232582"
+    },
+    "imap-255": {
+      "timestamp": "2026-06-16T20:02:52.391349"
+    },
+    "imap-256": {
+      "timestamp": "2026-06-16T20:02:52.647354"
+    },
+    "imap-257": {
+      "timestamp": "2026-06-16T20:02:52.827647"
+    },
+    "imap-241": {
+      "timestamp": "2026-06-16T20:09:08.656546"
+    },
+    "imap-242": {
+      "timestamp": "2026-06-16T20:09:08.820617"
+    },
+    "imap-243": {
+      "timestamp": "2026-06-16T20:09:09.009156"
+    },
+    "imap-244": {
+      "timestamp": "2026-06-16T20:09:09.169200"
+    },
+    "imap-245": {
+      "timestamp": "2026-06-16T20:09:09.345526"
+    },
+    "imap-246": {
+      "timestamp": "2026-06-16T20:09:09.520395"
+    },
+    "imap-247": {
+      "timestamp": "2026-06-16T20:09:09.689136"
+    },
+    "imap-248": {
+      "timestamp": "2026-06-16T20:09:09.852793"
+    },
+    "imap-290": {
+      "timestamp": "2026-06-16T20:09:38.237432"
+    },
+    "imap-291": {
+      "timestamp": "2026-06-16T20:10:13.503183"
     }
   },
   "failed": {
@@ -109,6 +241,62 @@
     },
     "imap-6208": {
       "timestamp": "2026-06-14T18:23:49.765234",
+      "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
+    },
+    "imap-6230": {
+      "timestamp": "2026-06-15T21:49:46.181960",
+      "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
+    },
+    "imap-6233": {
+      "timestamp": "2026-06-15T21:49:46.248996",
+      "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
+    },
+    "imap-6234": {
+      "timestamp": "2026-06-15T21:49:46.318756",
+      "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
+    },
+    "imap-6236": {
+      "timestamp": "2026-06-15T21:49:46.368684",
+      "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
+    },
+    "imap-6237": {
+      "timestamp": "2026-06-15T21:49:46.416001",
+      "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
+    },
+    "imap-6238": {
+      "timestamp": "2026-06-15T21:49:46.443458",
+      "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
+    },
+    "imap-6239": {
+      "timestamp": "2026-06-15T21:49:46.480335",
+      "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
+    },
+    "imap-259": {
+      "timestamp": "2026-06-16T20:01:55.769061",
+      "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
+    },
+    "imap-260": {
+      "timestamp": "2026-06-16T20:01:55.808799",
+      "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
+    },
+    "imap-263": {
+      "timestamp": "2026-06-16T20:01:55.843778",
+      "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
+    },
+    "imap-264": {
+      "timestamp": "2026-06-16T20:01:55.879139",
+      "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
+    },
+    "imap-266": {
+      "timestamp": "2026-06-16T20:01:55.913126",
+      "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
+    },
+    "imap-267": {
+      "timestamp": "2026-06-16T20:01:55.947350",
+      "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
+    },
+    "imap-268": {
+      "timestamp": "2026-06-16T20:01:55.983809",
       "reason": "Failed to append Excel row: [Errno 13] Permission denied: 'data\\\\tracking.xlsx'"
     }
   }

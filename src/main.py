@@ -154,12 +154,33 @@ def run_pipeline(config_path: str = "config/config.yaml") -> None:
                 processed += 1
                 continue
 
-            # Step 3: RAG retrieval
-            logger.info("Searching knowledge base...")
-            query = f"{extracted.get('requirement', '')} {extracted.get('product', '')}"
-            chunks = retriever.search(query, top_k=config["chroma"].get("max_results", 5))
-            context_text = "\n\n".join(chunks) if chunks else "No relevant documentation found."
-            logger.info("Retrieved %d documentation chunk(s)", len(chunks))
+            # Step 3: RAG retrieval or Product Catalog
+            logger.info("Retrieving context...")
+            email_type = extracted.get("email_type", "Other").lower()
+            
+            if "sales" in email_type or "product" in email_type:
+                logger.info("Loading product catalog for sales/product inquiry...")
+                try:
+                    import json
+                    with open("data/product_catalog.json", "r", encoding="utf-8") as f:
+                        catalog_data = json.load(f)
+                    
+                    catalog_text = "CODESYS PRODUCT CATALOG:\n\n"
+                    for p in catalog_data:
+                        # Truncate description slightly to easily fit inside LLM context window
+                        desc = p['desc'][:200] + "..." if len(p['desc']) > 200 else p['desc']
+                        catalog_text += f"Product: {p['name']}\nPrice: {p['price']}\nLink: {p['link']}\nBasic/Starter: {p['is_basic']}\nDescription: {desc}\n\n"
+                    
+                    context_text = catalog_text
+                except Exception as e:
+                    logger.warning("Could not load product catalog: %s", e)
+                    context_text = "Product catalog not found."
+            else:
+                logger.info("Searching knowledge base for technical context...")
+                query = f"{extracted.get('requirement', '')} {extracted.get('product', '')}"
+                chunks = retriever.search(query, top_k=config["chroma"].get("max_results", 5))
+                context_text = "\n\n".join(chunks) if chunks else "No relevant documentation found."
+                logger.info("Retrieved %d documentation chunk(s)", len(chunks))
 
             # Step 4: Generate solution
             logger.info("Generating solution recommendation...")

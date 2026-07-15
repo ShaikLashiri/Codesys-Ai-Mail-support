@@ -1,0 +1,380 @@
+[
+  {
+    "name": "CODESYS Control Basic S",
+    "price": "\u20ac29.00",
+    "link": "https://store.codesys.com/en/codesys-control-basic-s-bundle.html",
+    "desc": "The application-based CODESYS ControlBasic Slicense is specially designed for the smallest applications with up to64 I/O channelsand can be used on all Control SL products without restrictions.Learn More",
+    "is_basic": true
+  },
+  {
+    "name": "CODESYS Control Basic M",
+    "price": "\u20ac69.00",
+    "link": "https://store.codesys.com/en/codesys-control-basic-m-bundle.html",
+    "desc": "The application-based CODESYS ControlBasic Mlicense is specially designed for applications with up totwo CANopen, Modbus or J1939fieldbus instances. It contains128 I/O channelsand can be used on all Control SL products without restrictions.Learn More",
+    "is_basic": true
+  },
+  {
+    "name": "CODESYS Control Basic L",
+    "price": "\u20ac89.00",
+    "link": "https://store.codesys.com/en/codesys-control-basic-l-bundle.html",
+    "desc": "The application-based CODESYS ControlBasic Llicense is specially designed for applications with up totwo CANopen, Modbus or J1939fieldbus instances. It contains256 I/O channelsand can be used on all Control SL products without restrictions.Learn More",
+    "is_basic": true
+  },
+  {
+    "name": "CODESYS Control Standard S",
+    "price": "\u20ac119.00",
+    "link": "https://store.codesys.com/en/codesys-control-standard-s-bundle.html",
+    "desc": "The application-based CODESYS ControlStandard Slicense is specially designed for applications witha complex fieldbus instance. It contains512 I/O channelsand can be used on all Control SL products without restrictions.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS Control Standard M",
+    "price": "\u20ac139.00",
+    "link": "https://store.codesys.com/en/codesys-control-standard-m-bundle.html",
+    "desc": "The application-based CODESYS ControlStandard Mlicense is specially designed for applications witha complex fieldbus instance. It contains1024 I/O channelsand can be used on all Control SL products without restrictions.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS Control Standard L",
+    "price": "\u20ac199.00",
+    "link": "https://store.codesys.com/en/codesys-control-standard-l-bundle.html",
+    "desc": "The application-based CODESYS ControlStandard Llicense is specially designed for applications withtwo complex fieldbus instances. It contains4096 I/O channelsand can be used on all Control SL products without restrictions.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS Control Performance M",
+    "price": "\u20ac349.00",
+    "link": "https://store.codesys.com/en/codesys-control-performance-m-bundle.html",
+    "desc": "The application-based CODESYS ControlPerformance Mlicense is specially designed for applications with the highest performance requirements. The function of pinning task groups to isolated cores enables a significant reduction in task jitter. The license also includesfour complex fieldbus instancesand8192 I/O channels. It can be used on all Control SL products without restrictions.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS Control Performance L",
+    "price": "\u20ac599.00",
+    "link": "https://store.codesys.com/en/codesys-control-performance-l-bundle.html",
+    "desc": "The application-based CODESYS ControlPerformance Llicense is specially designed for applications with the highest performance requirements. The function of pinning task groups to isolated cores enables a significant reduction in task jitter. The license also includeseight complex fieldbus instancesand16384 I/O channels. It can be used on all Control SL products without restrictions.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "Upgrade to CODESYS Control Basic M",
+    "price": "\u20ac69.00",
+    "link": "https://store.codesys.com/en/upgrade-to-codesys-control-basic-m.html",
+    "desc": "Upgrade of an already purchased application-based license (Base License) to the application-based licenseBasic M. The costs of the already purchased license (Base License) are fully credited.Learn More",
+    "is_basic": true
+  },
+  {
+    "name": "Upgrade auf CODESYS Control Basic L",
+    "price": "\u20ac89.00",
+    "link": "https://store.codesys.com/en/upgrade-to-codesys-control-basic-l.html",
+    "desc": "Upgrade of an already purchased application-based license (Base License) to the application-based licenseBasic L. The costs of the already purchased license (Base License) are fully credited.Learn More",
+    "is_basic": true
+  },
+  {
+    "name": "Upgrade to CODESYS Control Standard S",
+    "price": "\u20ac119.00",
+    "link": "https://store.codesys.com/en/upgrade-to-codesys-control-standard-s.html",
+    "desc": "Upgrade of an already purchased application-based license (Base License) to the application-based licenseStandard S. The costs of the already purchased license (Base License) are fully credited.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "Upgrade to CODESYS Control Standard M",
+    "price": "\u20ac139.00",
+    "link": "https://store.codesys.com/en/upgrade-to-codesys-control-standard-m.html",
+    "desc": "Upgrade of an already purchased application-based license (Base License) to the application-based licenseStandard M. The costs of the already purchased license (Base License) are fully credited.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "Upgrade to CODESYS Control Standard L",
+    "price": "\u20ac199.00",
+    "link": "https://store.codesys.com/en/upgrade-to-codesys-control-standard-l.html",
+    "desc": "Upgrade of an already purchased application-based license (Base License) to the application-based licenseStandard L. The costs of the already purchased license (Base License) are fully credited.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "Upgrade to CODESYS Control Performance M",
+    "price": "\u20ac349.00",
+    "link": "https://store.codesys.com/en/upgrade-to-codesys-control-performance-m.html",
+    "desc": "Upgrade of an already purchased application-based license (Base License) to the application-based licensePerformance M. The costs of the already purchased license (Base License) are fully credited.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "Upgrade to CODESYS Control Performance L",
+    "price": "\u20ac599.00",
+    "link": "https://store.codesys.com/en/upgrade-to-codesys-control-performance-l.html",
+    "desc": "Upgrade of an already purchased application-based license (Base License) to the application-based licensePerformance L. The costs of the already purchased license (Base License) are fully credited.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS Communication M",
+    "price": "\u20ac59.00",
+    "link": "https://store.codesys.com/en/codesys-communication-m.html",
+    "desc": "The CODESYS Communication M license enables the use of the Symbol Configuration, Communication Manager and Datasource Manager. The exchange of up to4096tags is allowed.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS Communication XXL",
+    "price": "\u20ac149.00",
+    "link": "https://store.codesys.com/en/codesys-communication-xxl.html",
+    "desc": "The CODESYS Communication M license enables the use of the Symbol Configuration, Communication Manager and Datasource Manager. The exchange of anunlimitednumber of tags is allowed.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS SoftMotion Axes (4)",
+    "price": "\u20ac160.00",
+    "link": "https://store.codesys.com/en/codesys-softmotion-axes-4.html",
+    "desc": "CODESYS SoftMotion Axes extends the functional range of CODESYS Control SL systems from pure logic to motion control with optional support for CNC and robotics.This license is application-based and requires at least the application-based license CODESYS Control Standard S for the PLC.With this license, up to4 real axes, and additionally4 virtual axes, can be controlled.The CODESYS SoftMotion package can be downloaded with the CODESYS Installer. The release notes are published on the CODESYS website.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS SoftMotion Axes (8)",
+    "price": "\u20ac220.00",
+    "link": "https://store.codesys.com/en/codesys-softmotion-axes-8.html",
+    "desc": "CODESYS SoftMotion Axes extends the functional range of CODESYS Control SL systems from pure logic to motion control with optional support for CNC and robotics.This license is application-based and requires at least the application-based license CODESYS Control Standard S for the PLC.With this license, up to8 real axes, and additionally8 virtual axes, can be controlled.The CODESYS SoftMotion package can be downloaded with the CODESYS Installer. The release notes are published on the CODESYS website.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS SoftMotion Axes (16)",
+    "price": "\u20ac320.00",
+    "link": "https://store.codesys.com/en/codesys-softmotion-axes-16.html",
+    "desc": "CODESYS SoftMotion Axes extends the functional range of CODESYS Control SL systems from pure logic to motion control with optional support for CNC and robotics.This license is application-based and requires at least the application-based license CODESYS Control Standard S for the PLC.With this license, up to16 real axes, and additionally16 virtual axes, can be controlled.The CODESYS SoftMotion package can be downloaded with the CODESYS Installer. The release notes are published on the CODESYS website.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS SoftMotion Axes (32)",
+    "price": "\u20ac430.00",
+    "link": "https://store.codesys.com/en/codesys-softmotion-axes-32.html",
+    "desc": "CODESYS SoftMotion Axes extends the functional range of CODESYS Control SL systems from pure logic to motion control with optional support for CNC and robotics.This license is application-based and requires at least the application-based license CODESYS Control Standard S for the PLC.With this license, up to32 real axes, and additionally32 virtual axes, can be controlled.The CODESYS SoftMotion package can be downloaded with the CODESYS Installer. The release notes are published on the CODESYS website.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS SoftMotion Axes (48)",
+    "price": "\u20ac510.00",
+    "link": "https://store.codesys.com/en/codesys-softmotion-axes-48.html",
+    "desc": "CODESYS SoftMotion Axes extends the functional range of CODESYS Control SL systems from pure logic to motion control with optional support for CNC and robotics.This license is application-based and requires at least the application-based license CODESYS Control Standard S for the PLC.With this license, up to48 real axes, and additionally48 virtual axes, can be controlled.The CODESYS SoftMotion package can be downloaded with the CODESYS Installer. The release notes are published on the CODESYS website.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS SoftMotion Axes (64)",
+    "price": "\u20ac580.00",
+    "link": "https://store.codesys.com/en/codesys-softmotion-axes-64.html",
+    "desc": "CODESYS SoftMotion Axes extends the functional range of CODESYS Control SL systems from pure logic to motion control with optional support for CNC and robotics.This license is application-based and requires at least the application-based license CODESYS Control Standard S for the PLC.With this license, up to64 real axes, and additionally64 virtual axes, can be controlled.The CODESYS SoftMotion package can be downloaded with the CODESYS Installer. The release notes are published on the CODESYS website.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS SoftMotion Axes (96)",
+    "price": "\u20ac720.00",
+    "link": "https://store.codesys.com/en/codesys-softmotion-axes-96.html",
+    "desc": "CODESYS SoftMotion Axes extends the functional range of CODESYS Control SL systems from pure logic to motion control with optional support for CNC and robotics.This license is application-based and requires at least the application-based license CODESYS Control Standard S for the PLC.With this license, up to96 real axes, and additionally96 virtual axes, can be controlled.The CODESYS SoftMotion package can be downloaded with the CODESYS Installer. The release notes are published on the CODESYS website.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS SoftMotion Axes (128)",
+    "price": "\u20ac860.00",
+    "link": "https://store.codesys.com/en/codesys-softmotion-axes-128.html",
+    "desc": "CODESYS SoftMotion Axes extends the functional range of CODESYS Control SL systems from pure logic to motion control with optional support for CNC and robotics.This license is application-based and requires at least the application-based license CODESYS Control Standard S for the PLC.With this license, up to128 real axes, and additionally128 virtual axes, can be controlled.The CODESYS SoftMotion package can be downloaded with the CODESYS Installer. The release notes are published on the CODESYS website.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS SoftMotion Axes (256)",
+    "price": "\u20ac1,420.00",
+    "link": "https://store.codesys.com/en/codesys-softmotion-axes-256.html",
+    "desc": "CODESYS SoftMotion Axes extends the functional range of CODESYS Control SL systems from pure logic to motion control with optional support for CNC and robotics.This license is application-based and requires at least the application-based license CODESYS Control Standard S for the PLC.With this license, up to256 real axes, and additionally256 virtual axes, can be controlled.The CODESYS SoftMotion package can be downloaded with the CODESYS Installer. The release notes are published on the CODESYS website.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS SoftMotion Axis Groups/CNC Interpolators (1)",
+    "price": "\u20ac160.00",
+    "link": "https://store.codesys.com/en/cds-softmotion-axis-groups-cnc-1.html",
+    "desc": "CODESYS SoftMotion Axis Groups/CNC Interpolators extends the functional range of CODESYS Control SL systems from pure logic to motion control with support for CNC and robotics.This license is application-based and requires at least the application-based license CODESYS Control Standard S for the PLC.With this product1 axis group or 1 CNC interpolatorcan be controlled.The CODESYS SoftMotion package can be downloaded with the CODESYS Installer. The release notes are published on the CODESYS website.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS SoftMotion Axis Groups/CNC Interpolators (2)",
+    "price": "\u20ac300.00",
+    "link": "https://store.codesys.com/en/cds-softmotion-axis-groups-cnc-2.html",
+    "desc": "CODESYS SoftMotion Axis Groups/CNC Interpolators extends the functional range of CODESYS Control SL systems from pure logic to motion control with support for CNC and robotics.This license is application-based and requires at least the application-based license CODESYS Control Standard S for the PLC.With this product2 axis groups or CNC interpolatorscan be controlled.The CODESYS SoftMotion package can be downloaded with the CODESYS Installer. The release notes are published on the CODESYS website.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS SoftMotion Axis Groups/CNC Interpolators (3)",
+    "price": "\u20ac440.00",
+    "link": "https://store.codesys.com/en/cds-softmotion-axis-groups-cnc-3.html",
+    "desc": "CODESYS SoftMotion Axis Groups/CNC Interpolators extends the functional range of CODESYS Control SL systems from pure logic to motion control with support for CNC and robotics.This license is application-based and requires at least the application-based license CODESYS Control Standard S for the PLC.With this product3 axis groups or CNC interpolatorscan be controlled.The CODESYS SoftMotion package can be downloaded with the CODESYS Installer. The release notes are published on the CODESYS website.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS SoftMotion Axis Groups/CNC Interpolators (4)",
+    "price": "\u20ac560.00",
+    "link": "https://store.codesys.com/en/cds-softmotion-axis-groups-cnc-4.html",
+    "desc": "CODESYS SoftMotion Axis Groups/CNC Interpolators extends the functional range of CODESYS Control SL systems from pure logic to motion control with support for CNC and robotics.This license is application-based and requires at least the application-based license CODESYS Control Standard S for the PLC.With this product4 axis groups or CNC interpolatorscan be controlled.The CODESYS SoftMotion package can be downloaded with the CODESYS Installer. The release notes are published on the CODESYS website.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS SoftMotion Axis Groups/CNC Interpolators (5)",
+    "price": "\u20ac680.00",
+    "link": "https://store.codesys.com/en/cds-softmotion-axis-groups-cnc-5.html",
+    "desc": "CODESYS SoftMotion Axis Groups/CNC Interpolators extends the functional range of CODESYS Control SL systems from pure logic to motion control with support for CNC and robotics.This license is application-based and requires at least the application-based license CODESYS Control Standard S for the PLC.With this product5 axis groups or CNC interpolatorscan be controlled.The CODESYS SoftMotion package can be downloaded with the CODESYS Installer. The release notes are published on the CODESYS website.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS SoftMotion Axis Groups/CNC Interpolators (6)",
+    "price": "\u20ac800.00",
+    "link": "https://store.codesys.com/en/cds-softmotion-axis-groups-cnc-6.html",
+    "desc": "CODESYS SoftMotion Axis Groups/CNC Interpolators extends the functional range of CODESYS Control SL systems from pure logic to motion control with support for CNC and robotics.This license is application-based and requires at least the application-based license CODESYS Control Standard S for the PLC.With this product6 axis groups or CNC interpolatorscan be controlled.The CODESYS SoftMotion package can be downloaded with the CODESYS Installer. The release notes are published on the CODESYS website.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS Visualization M",
+    "price": "\u20ac44.50",
+    "link": "https://store.codesys.com/en/codesys-visualization-m.html",
+    "desc": "The application-based license CODESYS Visualization M enables a CODESYS visualization with up to2048data points. This can be displayed as a WebVisu, as a TargetVisu or both.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS Visualization L",
+    "price": "\u20ac79.00",
+    "link": "https://store.codesys.com/en/codesys-visualization-l.html",
+    "desc": "The application-based license CODESYS Visualization M enables a CODESYS visualization with up to4096data points. This can be displayed as a WebVisu, as a TargetVisu or both.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS Visualization XL",
+    "price": "\u20ac149.00",
+    "link": "https://store.codesys.com/en/codesys-visualization-xl.html",
+    "desc": "The application-based license CODESYS Visualization M enables a CODESYS visualization with up to8192data points. This can be displayed as a WebVisu, as a TargetVisu or both.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS Visualization XXL",
+    "price": "\u20ac249.00",
+    "link": "https://store.codesys.com/en/codesys-visualization-xxl.html",
+    "desc": "The application-based license CODESYS Visualization XXL enables a CODESYS visualization withunlimiteddata points. This can be displayed as a WebVisu, as a TargetVisu or both.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS SoftMotion Light SL",
+    "price": "\u20ac192.00",
+    "link": "https://store.codesys.com/en/codesys-softmotion-light-sl.html",
+    "desc": "CODESYS SoftMotion Light extends the functional range of CODESYS Control SL systems from pure logic to motion control.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS Key",
+    "price": "\u20ac40.00",
+    "link": "https://store.codesys.com/en/codesys-key.html",
+    "desc": "The CODESYS Key is a USB dongle for secure storage of your software licenses based on CodeMeter\u00ae technology.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS Safe Control 32",
+    "price": "\u20ac339.00",
+    "link": "https://store.codesys.com/en/codesys-safe-control-32-bundle.html",
+    "desc": "Our application-based licence for functional safe PLCs offers you maximum flexibility and cost efficiency. The licence is based on the number of safe connections and allows up to32 safe connections. Perfect for tailored safety in your automation system.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS Safe Control 24",
+    "price": "\u20ac259.00",
+    "link": "https://store.codesys.com/en/codesys-safe-control-24-bundle.html",
+    "desc": "Our application-based licence for functional safe PLCs offers you maximum flexibility and cost efficiency. The licence is based on the number of safe connections and allows up to24 safe connections. Perfect for tailored safety in your automation system.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "Upgrade to CODESYS Safe Control 32",
+    "price": "\u20ac339.00",
+    "link": "https://store.codesys.com/en/upgrade-to-codesys-safe-control-32.html",
+    "desc": "Our application-based licence for functional safe PLCs offers you maximum flexibility and cost efficiency. The licence is based on the number of safe connections and allows up to32 safe connections. Perfect for tailored safety in your automation system.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "Upgrade to CODESYS Safe Control 24",
+    "price": "\u20ac259.00",
+    "link": "https://store.codesys.com/en/upgrade-to-codesys-safe-control-24.html",
+    "desc": "Our application-based licence for functional safe PLCs offers you maximum flexibility and cost efficiency. The licence is based on the number of safe connections and allows up to24 safe connections. Perfect for tailored safety in your automation system.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "Upgrade to CODESYS Control Performance XL",
+    "price": "\u20ac949.00",
+    "link": "https://store.codesys.com/en/upgrade-to-codesys-control-performance-xl.html",
+    "desc": "The application-based CODESYS ControlPerformance XLlicense is specially designed for applications with the highest performance requirements. The function of pinning task groups to isolated cores enables a significant reduction in task jitter. The license also includes16 complex fieldbus instances(up to eight as host) and65535 I/O channels. It can be used on all Control SL products without restrictions.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS Control Performance XL",
+    "price": "\u20ac949.00",
+    "link": "https://store.codesys.com/en/codesys-control-performance-xl-bundle.html",
+    "desc": "The application-based CODESYS ControlPerformance XLlicense is specially designed for applications with the highest performance requirements. The function of pinning task groups to isolated cores enables a significant reduction in task jitter. The license also includes16 complex fieldbus instances(up to eight as host) and65535 I/O channels. It can be used on all Control SL products without restrictions.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS Safe Control 192",
+    "price": "\u20ac699.00",
+    "link": "https://store.codesys.com/en/codesys-safe-control-192-bundle.html",
+    "desc": "Our application-based licence for functional safe PLCs offers you maximum flexibility and cost efficiency. The licence is based on the number of safe connections and allows up to192 safe connections. Perfect for tailored safety in your automation system.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS Safe Control 64",
+    "price": "\u20ac489.00",
+    "link": "https://store.codesys.com/en/codesys-safe-control-64-bundle.html",
+    "desc": "Our application-based licence for functional safe PLCs offers you maximum flexibility and cost efficiency. The licence is based on the number of safe connections and allows up to64 safe connections. Perfect for tailored safety in your automation system.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS Safe Control 16",
+    "price": "\u20ac199.00",
+    "link": "https://store.codesys.com/en/codesys-safe-control-16-bundle.html",
+    "desc": "Our application-based licence for functional safe PLCs offers you maximum flexibility and cost efficiency. The licence is based on the number of safe connections and allows up to16 safe connections. Perfect for tailored safety in your automation system.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS Safe Control 4",
+    "price": "\u20ac89.00",
+    "link": "https://store.codesys.com/en/codesys-safe-control-4-bundle.html",
+    "desc": "Our application-based licence for functional safe PLCs offers you maximum flexibility and cost efficiency. The licence is based on the number of safe connections and allows up to4 safe connections. Perfect for tailored safety in your automation system.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "CODESYS Safe Control 8",
+    "price": "\u20ac139.00",
+    "link": "https://store.codesys.com/en/codesys-safe-control-8-bundle.html",
+    "desc": "Our application-based licence for functional safe PLCs offers you maximum flexibility and cost efficiency. The licence is based on the number of safe connections and allows up to8 safe connections. Perfect for tailored safety in your automation system.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "PROFIsafe V2.6",
+    "price": "\u20ac100.00",
+    "link": "https://store.codesys.com/en/profisafe-v2-6.html",
+    "desc": "Licence to use the PROFINET V2.6 host functionality including TCI-based tools and i-Par server for application-based CODESYS safety controllers.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "Upgrade to CODESYS Safe Control 192",
+    "price": "\u20ac699.00",
+    "link": "https://store.codesys.com/en/upgarde-to-codesys-safe-control-192.html",
+    "desc": "Our application-based licence for functional safe PLCs offers you maximum flexibility and cost efficiency. The licence is based on the number of safe connections and allows up to192 safe connections. Perfect for tailored safety in your automation system.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "Upgrade to CODESYS Safe Control 64",
+    "price": "\u20ac489.00",
+    "link": "https://store.codesys.com/en/upgrade-to-codesys-safe-control-64.html",
+    "desc": "Our application-based licence for functional safe PLCs offers you maximum flexibility and cost efficiency. The licence is based on the number of safe connections and allows up to64 safe connections. Perfect for tailored safety in your automation system.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "Upgrade to CODESYS Safe Control 16",
+    "price": "\u20ac199.00",
+    "link": "https://store.codesys.com/en/upgrade-to-codesys-safe-control-16.html",
+    "desc": "Our application-based licence for functional safe PLCs offers you maximum flexibility and cost efficiency. The licence is based on the number of safe connections and allows up to16 safe connections. Perfect for tailored safety in your automation system.Learn More",
+    "is_basic": false
+  },
+  {
+    "name": "Upgrade to CODESYS Safe Control 8",
+    "price": "\u20ac139.00",
+    "link": "https://store.codesys.com/en/upgrade-to-codesys-safe-control-8.html",
+    "desc": "Our application-based licence for functional safe PLCs offers you maximum flexibility and cost efficiency. The licence is based on the number of safe connections and allows up to8 safe connections. Perfect for tailored safety in your automation system.Learn More",
+    "is_basic": false
+  }
+]

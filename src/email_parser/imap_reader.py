@@ -48,8 +48,10 @@ class ImapEmailReader:
         return result
 
     def _get_email_body(self, msg: Any) -> str:
-        """Extract plain text body from the email message."""
+        """Extract plain text body from the email message, falling back to HTML."""
         body = ""
+        html_body = ""
+        
         if msg.is_multipart():
             for part in msg.walk():
                 content_type = part.get_content_type()
@@ -61,12 +63,28 @@ class ImapEmailReader:
                         break
                     except Exception as e:
                         logger.warning("Failed to decode multipart plain text: %s", e)
+                elif content_type == "text/html" and "attachment" not in content_disposition:
+                    try:
+                        html_body = part.get_payload(decode=True).decode(part.get_content_charset() or "utf-8", errors="replace")
+                    except Exception as e:
+                        logger.warning("Failed to decode multipart HTML text: %s", e)
         else:
             if msg.get_content_type() == "text/plain":
                 try:
                     body = msg.get_payload(decode=True).decode(msg.get_content_charset() or "utf-8", errors="replace")
                 except Exception as e:
                     logger.warning("Failed to decode plain text: %s", e)
+            elif msg.get_content_type() == "text/html":
+                try:
+                    html_body = msg.get_payload(decode=True).decode(msg.get_content_charset() or "utf-8", errors="replace")
+                except Exception as e:
+                    logger.warning("Failed to decode HTML text: %s", e)
+        
+        # Fallback: if no plain text was found, strip tags from HTML
+        if not body and html_body:
+            body = re.sub(r'<[^>]+>', ' ', html_body)
+            # Unescape common HTML entities
+            body = body.replace('&nbsp;', ' ').replace('&amp;', '&').replace('&lt;', '<').replace('&gt;', '>')
         
         # Clean up excessive whitespace
         return re.sub(r'\n{3,}', '\n\n', body).strip()
